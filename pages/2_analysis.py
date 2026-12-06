@@ -40,5 +40,3 @@ if plot:
         st.plotly_chart(fig, use_container_width=True)
 
 
-if st.button("Next ➡️"):
-    st.switch_page("pages/3_Overall_Analysis.py")

@@ -80,5 +80,3 @@ if plot3:
                            color_discrete_sequence=px.colors.qualitative.Bold),
                     use_container_width=True)
 
-if st.button("⬅️ Previous"):
-    st.switch_page("pages/4_state_wise.py")

@@ -55,5 +55,3 @@ with col3:
     st.write("Compare demographic data across states.")
 
 
-if st.button("Next ➡️"):
-    st.switch_page("pages/2_Analysis.py")
