@@ -16,8 +16,9 @@ st.sidebar.title("📌 Visualization of India")
 selected_state = st.sidebar.selectbox("Select a State",list_of_state)
 
 list= df.columns
-primary= st.sidebar.selectbox("select primary parameter",list)
-secondary = st.sidebar.selectbox("select secondary paramerter",list)
+list1=list.drop("District")
+primary= st.sidebar.selectbox("select primary parameter",list1)
+secondary = st.sidebar.selectbox("select secondary paramerter",list1)
 
 plot = st.sidebar.button("Plot Graph👍")
 
