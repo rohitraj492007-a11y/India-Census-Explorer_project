@@ -19,7 +19,7 @@ third = st.sidebar.selectbox("Select Third State",pk)
 
 plot=st.sidebar.button("Plot Bar Chart 📊")
 plot1= st.sidebar.button("Plot Pie Chart 🥧 ")
-plot2 = st.sidebar.button("Plot Map 🗺️")
+
 
 
 # Filter selected states
